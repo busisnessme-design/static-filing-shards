@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T03:18:12Z",
+  "updatedAt": "2026-12-10T10:10:43Z",
   "indexes": {
     "SP500": {
       "label": "S&P 500",
@@ -3043,12 +3043,8 @@
         "ziff davis",
         "zurn elkay water solutions"
       ],
-      "added": [
-        "FRSH"
-      ],
-      "removed": [
-        "BLFS"
-      ]
+      "added": [],
+      "removed": []
     },
     "NDX100": {
       "label": "Nasdaq-100",
