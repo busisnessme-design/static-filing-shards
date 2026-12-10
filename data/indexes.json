@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:44:12Z",
+  "updatedAt": "2026-12-10T03:18:12Z",
   "indexes": {
     "SP500": {
       "label": "S&P 500",
@@ -1914,7 +1914,6 @@
         "BKE",
         "BKU",
         "BL",
-        "BLFS",
         "BLKB",
         "BMI",
         "BNL",
@@ -2045,6 +2044,7 @@
         "FMC",
         "FORM",
         "FOXF",
+        "FRSH",
         "FRPT",
         "FSS",
         "FTDR",
@@ -2519,7 +2519,6 @@
         "the buckle",
         "bankunited",
         "blackline systems",
-        "biolife solutions",
         "blackbaud",
         "badger meter",
         "broadstone net lease",
@@ -2650,6 +2649,7 @@
         "fmc",
         "formfactor",
         "fox factory",
+        "freshworks",
         "freshpet",
         "federal signal",
         "frontdoor",
@@ -3043,8 +3043,12 @@
         "ziff davis",
         "zurn elkay water solutions"
       ],
-      "added": [],
-      "removed": []
+      "added": [
+        "FRSH"
+      ],
+      "removed": [
+        "BLFS"
+      ]
     },
     "NDX100": {
       "label": "Nasdaq-100",
