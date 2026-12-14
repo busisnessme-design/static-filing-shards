@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:32:13Z",
+  "updatedAt": "2026-12-14T17:34:09Z",
   "indexes": {
     "SP500": {
       "label": "S&P 500",
@@ -2042,7 +2042,6 @@
         "FIZZ",
         "FLO",
         "FMC",
-        "FORM",
         "FOXF",
         "FRSH",
         "FRPT",
@@ -2225,6 +2224,7 @@
         "OGN",
         "OI",
         "OII",
+        "OLN",
         "OMCL",
         "OPLN",
         "OSIS",
@@ -2278,7 +2278,6 @@
         "PZZA",
         "QDEL",
         "QNST",
-        "QRVO",
         "QTWO",
         "RAMP",
         "RAL",
@@ -2418,6 +2417,7 @@
         "WGO",
         "WHD",
         "WINA",
+        "WK",
         "WKC",
         "WLY",
         "WOR",
@@ -2647,7 +2647,6 @@
         "national beverage",
         "flowers foods",
         "fmc",
-        "formfactor",
         "fox factory",
         "freshworks",
         "freshpet",
@@ -2830,6 +2829,7 @@
         "organon",
         "o i glass",
         "oceaneering international",
+        "olin",
         "omnicell",
         "openlane",
         "osi systems",
@@ -2883,7 +2883,6 @@
         "papa john s pizza",
         "quidelortho",
         "quinstreet",
-        "qorvo",
         "q2",
         "liveramp",
         "ralliant",
@@ -3023,6 +3022,7 @@
         "winnebago industries",
         "cactus",
         "winmark",
+        "workiva",
         "world kinect",
         "john wiley sons",
         "worthington enterprises",
@@ -3043,8 +3043,14 @@
         "ziff davis",
         "zurn elkay water solutions"
       ],
-      "added": [],
-      "removed": []
+      "added": [
+        "OLN",
+        "WK"
+      ],
+      "removed": [
+        "FORM",
+        "QRVO"
+      ]
     },
     "NDX100": {
       "label": "Nasdaq-100",
