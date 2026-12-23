@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:35:09Z",
+  "updatedAt": "2026-12-23T08:48:43Z",
   "indexes": {
     "SP500": {
       "label": "S&P 500",
@@ -19,7 +19,6 @@
         "ABNB",
         "AKAM",
         "ALB",
-        "ARE",
         "ALGN",
         "ALLE",
         "LNT",
@@ -103,6 +102,7 @@
         "CRL",
         "SCHW",
         "CHTR",
+        "LNG",
         "CVX",
         "CMG",
         "CB",
@@ -326,7 +326,6 @@
         "MNST",
         "MCO",
         "MS",
-        "MOS",
         "MSI",
         "MSCI",
         "NDAQ",
@@ -400,6 +399,7 @@
         "HOOD",
         "RKT",
         "ROK",
+        "ROIV",
         "ROL",
         "ROP",
         "ROST",
@@ -524,7 +524,6 @@
         "airbnb",
         "akamai technologies",
         "albemarle",
-        "alexandria real estate equities",
         "align technology",
         "allegion",
         "alliant energy",
@@ -608,6 +607,7 @@
         "charles river laboratories",
         "charles schwab",
         "charter communications",
+        "cheniere energy",
         "chevron",
         "chipotle mexican grill",
         "chubb",
@@ -831,7 +831,6 @@
         "monster beverage",
         "moody s",
         "morgan stanley",
-        "mosaic",
         "motorola solutions",
         "msci",
         "nasdaq",
@@ -905,6 +904,7 @@
         "robinhood markets",
         "rocket companies",
         "rockwell automation",
+        "roivant sciences",
         "rollins",
         "roper technologies",
         "ross stores",
@@ -1015,8 +1015,14 @@
         "zimmer biomet",
         "zoetis"
       ],
-      "added": [],
-      "removed": []
+      "added": [
+        "LNG",
+        "ROIV"
+      ],
+      "removed": [
+        "ARE",
+        "MOS"
+      ]
     },
     "SP400": {
       "label": "S&P 400 MidCap",
