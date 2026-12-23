@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:48:43Z",
+  "updatedAt": "2026-12-23T16:44:11Z",
   "indexes": {
     "SP500": {
       "label": "S&P 500",
@@ -1015,14 +1015,8 @@
         "zimmer biomet",
         "zoetis"
       ],
-      "added": [
-        "LNG",
-        "ROIV"
-      ],
-      "removed": [
-        "ARE",
-        "MOS"
-      ]
+      "added": [],
+      "removed": []
     },
     "SP400": {
       "label": "S&P 400 MidCap",
