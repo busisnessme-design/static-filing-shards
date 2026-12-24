@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:50:35Z",
+  "updatedAt": "2026-12-24T16:42:08Z",
   "indexes": {
     "SP500": {
       "label": "S&P 500",
@@ -2098,6 +2098,7 @@
         "ICUI",
         "IIPR",
         "INDB",
+        "INGM",
         "INSP",
         "INSW",
         "INVA",
@@ -2239,7 +2240,6 @@
         "PATK",
         "PBH",
         "PBI",
-        "PCRX",
         "PDFS",
         "PEB",
         "PECO",
@@ -2703,6 +2703,7 @@
         "icu medical",
         "innovative industrial properties",
         "independent bank",
+        "ingram micro",
         "inspire medical systems",
         "international seaways",
         "innoviva",
@@ -2844,7 +2845,6 @@
         "patrick industries",
         "prestige consumer healthcare",
         "pitney bowes",
-        "pacira biosciences",
         "pdf solutions",
         "pebblebrook hotel trust",
         "phillips edison",
@@ -3043,8 +3043,12 @@
         "ziff davis",
         "zurn elkay water solutions"
       ],
-      "added": [],
-      "removed": []
+      "added": [
+        "INGM"
+      ],
+      "removed": [
+        "PCRX"
+      ]
     },
     "NDX100": {
       "label": "Nasdaq-100",
