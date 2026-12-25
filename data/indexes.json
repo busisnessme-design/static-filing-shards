@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T00:37:26Z",
+  "updatedAt": "2026-12-25T08:48:37Z",
   "indexes": {
     "SP500": {
       "label": "S&P 500",
@@ -1243,6 +1243,7 @@
         "LPX",
         "LSCC",
         "LSTR",
+        "LTH",
         "M",
         "MANH",
         "MAT",
@@ -1327,7 +1328,6 @@
         "RLI",
         "RMBS",
         "RNR",
-        "ROIV",
         "RPM",
         "RRC",
         "RRX",
@@ -1368,6 +1368,7 @@
         "SWX",
         "SYNA",
         "TEX",
+        "TGTX",
         "THC",
         "THG",
         "THO",
@@ -1408,7 +1409,6 @@
         "WEX",
         "WFRD",
         "WH",
-        "WHR",
         "WING",
         "WLK",
         "WMG",
@@ -1645,6 +1645,7 @@
         "louisiana pacific",
         "lattice semiconductor",
         "landstar system",
+        "life time",
         "macy s",
         "manhattan associates",
         "mattel",
@@ -1729,7 +1730,6 @@
         "rli",
         "rambus",
         "renaissancere",
-        "roivant sciences",
         "rpm international",
         "range resources",
         "regal rexnord",
@@ -1770,6 +1770,7 @@
         "southwest gas",
         "synaptics",
         "terex",
+        "tg therapeutics",
         "tenet health",
         "hanover insurance",
         "thor industries",
@@ -1810,7 +1811,6 @@
         "wex",
         "weatherford international",
         "wyndham hotels resorts",
-        "whirlpool",
         "wingstop",
         "westlake",
         "warner music",
@@ -1826,8 +1826,14 @@
         "yeti",
         "zions bancorporation"
       ],
-      "added": [],
-      "removed": []
+      "added": [
+        "LTH",
+        "TGTX"
+      ],
+      "removed": [
+        "ROIV",
+        "WHR"
+      ]
     },
     "SP600": {
       "label": "S&P 600 SmallCap",
