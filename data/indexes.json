@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T00:31:54Z",
+  "updatedAt": "2026-12-27T08:39:13Z",
   "indexes": {
     "SP500": {
       "label": "S&P 500",
@@ -1826,12 +1826,8 @@
         "yeti",
         "zions bancorporation"
       ],
-      "added": [
-        "SSNC"
-      ],
-      "removed": [
-        "KBR"
-      ]
+      "added": [],
+      "removed": []
     },
     "SP600": {
       "label": "S&P 600 SmallCap",
